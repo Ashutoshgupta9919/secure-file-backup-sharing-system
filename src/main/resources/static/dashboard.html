@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Secure Backup</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header class="topbar">
+        <div>
+            <h1>Secure Backup</h1>
+            <p id="welcomeText">Dashboard</p>
+        </div>
+        <button id="logoutBtn" class="secondary-btn">Logout</button>
+    </header>
+
+    <main class="dashboard">
+        <section class="upload-area">
+            <h2>Upload File</h2>
+            <form id="uploadForm" class="upload-form">
+                <input type="file" id="fileInput">
+                <button type="submit" class="primary-btn">Upload</button>
+            </form>
+            <p id="message" class="message"></p>
+        </section>
+
+        <section class="files-area">
+            <div class="section-heading">
+                <h2>My Files</h2>
+                <button id="refreshBtn" class="secondary-btn">Refresh</button>
+            </div>
+            <div id="fileList" class="file-list"></div>
+        </section>
+    </main>
+
+    <script src="js/dashboard.js"></script>
+</body>
+</html>

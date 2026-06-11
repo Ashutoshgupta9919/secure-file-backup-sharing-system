@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Signup - Secure Backup</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <main class="auth-page">
+        <section class="auth-box">
+            <div class="app-title">
+                <h1>Create Account</h1>
+                <p>Start storing your files safely</p>
+            </div>
+
+            <form id="signupForm" class="form">
+                <label for="username">Username</label>
+                <input type="text" id="username" placeholder="Minimum 3 characters">
+
+                <label for="password">Password</label>
+                <input type="password" id="password" placeholder="Minimum 4 characters">
+
+                <button type="submit" class="primary-btn">Signup</button>
+                <p id="message" class="message"></p>
+            </form>
+
+            <p class="small-text">
+                Already have an account? <a href="login.html">Login</a>
+            </p>
+        </section>
+    </main>
+
+    <script src="js/auth.js"></script>
+</body>
+</html>
